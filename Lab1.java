@@ -114,19 +114,26 @@ public class Lab1 {
         int fInt = input.nextInt();
         System.out.print("Enter second integer: ");
         int sInt = input.nextInt(); // >, <, >= <=, ==, !=
-        if(fInt > sInt){ System.out.println(fInt +" > " + sInt); }else{  System.out.println(fInt +" < " + sInt);}
-        if(fInt < sInt){ System.out.println(fInt +" < " + sInt); }else{  System.out.println(fInt +" > " + sInt);}
-        if(fInt >= sInt){ System.out.println(fInt +" >=" + sInt); }else{  System.out.println(fInt +" <= " + sInt);}
-        if(fInt <= sInt){ System.out.println(fInt +" <= " + sInt); }else{  System.out.println(fInt +" >= " + sInt);}
-        if(fInt == sInt){ System.out.println(fInt +" == " + sInt); }else{  System.out.println(fInt +" != " + sInt);}
-        if(fInt != sInt){ System.out.println(fInt +" != " + sInt); }else{  System.out.println(fInt +" == " + sInt);}
+        if(sInt == fInt){
+            System.out.println(fInt +" = " + sInt);
+            System.out.println(fInt +" <= " + sInt);
+            System.out.println(fInt +" >= " + sInt);
+        } else if (sInt > fInt) {
+            System.out.println(fInt +" != " + sInt);
+            System.out.println(fInt +" < " + sInt);
+            System.out.println(fInt +" <= " + sInt);
+        } else {
+            System.out.println(fInt +" != " + sInt);
+            System.out.println(fInt +" > " + sInt);
+            System.out.println(fInt +" >= " + sInt);
+        }
 
         /* Question 12*/
         System.out.print("Enter Seconds : ");
         int seconds = input.nextInt();
         int h = seconds/3600;
-        int m = seconds/60%60;
-        int s = seconds/60%60;
+        int m = seconds % 3600/60 ;
+        int s = seconds % 60;
 
         System.out.println(h +":"+m+":"+s);
 
@@ -243,3 +250,4 @@ public class Lab1 {
 
     }
     }
+
